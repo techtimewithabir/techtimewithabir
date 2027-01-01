@@ -11,7 +11,7 @@ tools that work fully offline where possible.
 ### Windows + Android
 | Project | What it does |
 |---|---|
-| **Lynvia** | Android phone as a wireless microphone, speaker and touchpad for PC — auto-reconnects, 32-bit & 64-bit Windows |
+| **[Lynvia](https://github.com/techtimewithabir/lynvia)** | Android phone as a wireless microphone, speaker and touchpad for PC — auto-reconnects, 32-bit & 64-bit Windows |
 | **zForge** | Phone as a 3D game controller for PC games — GTA III-era classics to modern games, up to 4 players |
 | **ZetronNexus** | All your cloud drives unified in one place, right inside Windows Explorer + Android app |
 | **ZetronVPN** | Free VPN for Windows, Android and browser extension, with live working servers |
@@ -40,7 +40,7 @@ tools that work fully offline where possible.
 | **KenweyMovies** | Movie website theme for Blogger |
 | **Portfolio** | My developer portfolio website |
 
-> 📦 Downloads for these tools are coming to GitHub Releases soon.
+> 📦 **Lynvia is live** — [download from Releases](https://github.com/techtimewithabir/lynvia/releases). The rest are coming one by one.
 
 ## 💻 What I Work With
 
