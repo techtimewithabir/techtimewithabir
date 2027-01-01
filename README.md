@@ -37,7 +37,6 @@ tools that work fully offline where possible.
 ### Web
 | Project | What it does |
 |---|---|
-| **জনপদের খবর** | Bangla news website — https://jonopoderkhobor.com |
 | **KenweyMovies** | Movie website theme for Blogger |
 | **Portfolio** | My developer portfolio website |
 
@@ -46,11 +45,6 @@ tools that work fully offline where possible.
 ## 💻 What I Work With
 
 `Python` · `PyQt` · `Kotlin / Android` · `JavaScript` · `HTML/CSS` · `Blogger / WordPress` · `Automation`
-
-## 🌐 Also Building
-
-- **TechTime With Abir** — daily tech tips and free tools in Bangla (Facebook / YouTube / TikTok: `@techtimewithabir`)
-- **Golpo Kissa – গল্প কিসসা** — Bangla cartoon stories (YouTube / TikTok: `@golpokissa`)
 
 ## 📬 Contact
 
